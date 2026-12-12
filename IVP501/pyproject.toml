@@ -1,0 +1,21 @@
+[project]
+name = "ivp501"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "truong51972", email = "tranquoctruong20@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "notebook>=7.6.5",
+    "opencv-python>=5.0.0.93",
+]
+
+[project.scripts]
+ivp501 = "ivp501:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
