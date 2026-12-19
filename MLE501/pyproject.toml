@@ -11,3 +11,9 @@ dependencies = [
     "scikit-learn>=1.8,<1.10",
     "threadpoolctl>=3.5",
 ]
+
+[project.optional-dependencies]
+discovery = [
+    "ipywidgets>=8.1",
+    "shap>=0.49",
+]
