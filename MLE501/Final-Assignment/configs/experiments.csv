@@ -1,0 +1,8 @@
+experiment_id,parent_id,baseline_id,title,hypothesis,status,decision_reason
+v1,,raw,Đặc trưng vật lý,Chênh nhiệt và tải có giúp HGB nhận diện ca hỏng?,accepted,Giữ ba biến cơ học để thử tiếp trên A.
+v2,v1,ordered_tuned,HGB và quy tắc,HGB có đổi được quyết định của quy tắc theo hạng?,accepted,Chọn HGB làm Model A để đối chiếu các nhánh sau.
+v3,v2,v2,Ensemble chuyên biệt,Các mô hình chuyên biệt có bổ sung tín hiệu cho A?,rejected,Stacking chưa vượt A về F1.
+v4,v2,v2,Học từ lỗi,SHAP và đặc trưng sai số có giúp tầng sau sửa lỗi?,rejected,Tầng sửa lỗi được chọn giữ nguyên quyết định của A.
+v5,v2,v2,Nhiễu nhãn và tương tác,Giảm trọng số hoặc mô hình hóa tương tác có giúp ích?,inconclusive,Giữ nhãn gốc. Xem log loss riêng với F1.
+v6,v5,v2,Đặc trưng ký hiệu,Công thức mới có cải thiện F1 ổn định qua ba seed?,inconclusive,Chênh lệch đổi dấu giữa các seed.
+v7,v2,v2,Chuyển phân phối,Cân bằng phân phối có giúp chuyển dây chuyền?,deferred,Cần dữ liệu độc lập sau khi xem benchmark B.
