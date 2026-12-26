@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "tabular-ml": {
+      "commit": "8792cca3392e7cca7b05dbe0b64c5c6610362793",
+      "computedHash": "b51f20c193486d6667175974e416995043465bf0189ce01bd8b625eaffcf695d",
+      "skillPath": "skills/tabular-ml/SKILL.md",
+      "source": "truong51972/coding-kit",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
